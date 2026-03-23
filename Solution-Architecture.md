@@ -1,5 +1,3 @@
-# Solution Architecture
-
 This page presents the high-level architecture of the SCARS solution.
 
 ## 1. Overview

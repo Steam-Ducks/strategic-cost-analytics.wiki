@@ -1,5 +1,3 @@
-# Business Rules
-
 This page describes the main business rules adopted in the SCARS project.
 
 ## 1. Consolidated Real Cost

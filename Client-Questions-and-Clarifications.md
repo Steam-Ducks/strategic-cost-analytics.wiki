@@ -1,5 +1,3 @@
-# Client Questions and Clarifications
-
 ## Round 1  
 **Asked:** 2026-03-10  
 **Answered:** 2026-03-12

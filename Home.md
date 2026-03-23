@@ -11,7 +11,6 @@ This wiki centralizes the detailed functional, analytical, and technical documen
 - [Solution Architecture](Solution-Architecture)
 - [Data Model](Data-Model)
 - [Analytical Views and Screens](Analytical-Views-and-Screens)
-- [Project Decisions and Assumptions](Project-Decisions-and-Assumptions)
 - [Development Guide](Development-Guide)
 
 ## Purpose

@@ -1,5 +1,3 @@
-# Data Model
-
 This page describes the analytical data model adopted in the SCARS project.
 
 ## 1. Modeling Approach

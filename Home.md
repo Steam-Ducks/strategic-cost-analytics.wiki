@@ -1,5 +1,3 @@
-# SCARS Wiki
-
 Welcome to the SCARS project wiki.
 
 This wiki centralizes the detailed functional, analytical, and technical documentation of the SCARS project.
@@ -9,7 +7,7 @@ This wiki centralizes the detailed functional, analytical, and technical documen
 - [Business Questions and Client Clarifications](Business-Questions-and-Client-Clarifications)
 - [Business Rules](Business-Rules)
 - [Solution Architecture](Solution-Architecture)
-- [Data Model](Data-Model)
+- [Database](Database)
 - [Analytical Views and Screens](Analytical-Views-and-Screens)
 - [Development Guide](Development-Guide)
 
@@ -23,7 +21,7 @@ This includes:
 - the clarifications and alignments obtained from the client;
 - the analytical rules used to calculate costs, budget indicators, and financial health;
 - the high-level architecture of the solution;
-- the dimensional data model and the role of each analytical table;
+- the database structure, including the logical model and dimensional organization;
 - the expected dashboards, reports, and screen behaviors;
 - the main technical and development guidelines for the team.
 
@@ -34,14 +32,16 @@ For general project information such as overview, contributors, backlog, deliver
 The wiki is organized to support both functional understanding and technical implementation of the solution.
 
 ### Business and Functional Documentation
+
 - business questions and analytical goals;
 - client clarifications and scope decisions;
 - business rules for cost, budget, and financial indicators;
 - analytical screens, reports, filters, and expected interactions.
 
 ### Technical Documentation
+
 - solution architecture and data flow;
-- dimensional modeling structure;
+- database structure and modeling;
 - fact and dimension responsibilities;
 - development and implementation guidelines.
 
@@ -52,7 +52,6 @@ For new team members or reviewers, the recommended reading order is:
 1. [Business Questions and Client Clarifications](Business-Questions-and-Client-Clarifications)
 2. [Business Rules](Business-Rules)
 3. [Solution Architecture](Solution-Architecture)
-4. [Data Model](Data-Model)
+4. [Database](Database)
 5. [Analytical Views and Screens](Analytical-Views-and-Screens)
-6. [Project Decisions and Assumptions](Project-Decisions-and-Assumptions)
-7. [Development Guide](Development-Guide)
+6. [Development Guide](Development-Guide)

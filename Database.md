@@ -1,6 +1,6 @@
 The database layer of the **Strategic Cost Analytics and Reporting System (SCARS)** was designed to support analytical processing and strategic decision-making in the context of cost management. Its structure organizes, integrates, and transforms operational data into a format suitable for reporting, dashboard visualization, and business analysis.
 
-To improve readability and documentation quality, the database design is presented through both a **logical model** and a **dimensional model**, highlighting the main entities, relationships, facts, and dimensions that support the analytical solution.
+To improve readability and documentation quality, the database design is presented through a **logical model** and a **dimensional organization**, highlighting the main entities, relationships, facts, and dimensions that support the analytical solution.
 
 ---
 
@@ -55,9 +55,7 @@ The dimensional model is composed of:
 - **Fact tables**, which store measurable business events
 - **Dimension tables**, which provide descriptive context for analysis
 
-If available, the dimensional model diagram can also be included below.
-
-![Dimensional Model](assets/dimensional-model.png)
+In this project, the dimensional organization was designed to support dashboard creation and strategic analysis, allowing users to interpret data from multiple business perspectives.
 
 ---
 
@@ -140,14 +138,6 @@ This process is important to:
 - Support the generation of strategic indicators
 
 The ETL layer connects the operational structure to the business intelligence environment, making the data suitable for decision support.
-
----
-
-## Documentation Notes
-
-This page was organized in the project Wiki to provide a more detailed technical reference than the repository’s main README file. While the README presents the project from a general perspective, this page focuses specifically on the database design and its role in the analytical solution.
-
-The diagrams included in this section help document the structure of the system and improve the understanding of the entities, relationships, and analytical organization adopted in the project.
 
 ---
 

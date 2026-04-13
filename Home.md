@@ -1,56 +1,46 @@
 # Welcome to the SCARS project wiki.
 
-This wiki centralizes the detailed functional, analytical, and technical documentation of the SCARS project.
+This wiki centralizes the main functional, analytical, and technical documentation of the SCARS project.
 
 ## Contents
 
-- [Business Questions and Client Clarifications](Business-Questions-and-Client-Clarifications)
 - [Business Rules](Business-Rules)
-- [Solution Architecture](Solution-Architecture)
+- [Client Questions and Clarifications](Client-Questions-and-Clarifications)
 - [ETL Process Documentation](ETL-Process-Documentation)
-- [Analytical Views and Screens](Analytical-Views-and-Screens)
-- [Development Guide](Development-Guide)
+- [Solution Architecture](Solution-Architecture)
 
 ## Purpose
 
-The purpose of this wiki is to document the main rules, decisions, structures, and analytical views adopted in the SCARS project.
+The purpose of this wiki is to document the main rules, decisions, structures, and technical directions adopted in the SCARS project.
 
 This includes:
 
-- the business questions the solution must answer;
-- the clarifications and alignments obtained from the client;
-- the analytical rules used to calculate costs, budget indicators, and financial health;
-- the high-level architecture of the solution;
+- the main business and analytical rules of the solution;
+- the clarifications and scope alignments obtained from the client;
 - the ETL process used to extract, transform, and load analytical data;
-- the expected dashboards, reports, and screen behaviors;
-- the main technical and development guidelines for the team.
+- the high-level architecture of the solution.
 
-For general project information such as overview, contributors, backlog, delivery schedule, sprint summary, and technology stack, please refer to the repository README.
+For general project information such as overview, contributors, backlog, sprint planning, delivery schedule, and technology stack, please refer to the repository README.
 
 ## Scope of the Wiki
 
-The wiki is organized to support both functional understanding and technical implementation of the solution.
+The wiki is organized to support both business understanding and technical implementation of the solution.
 
-### Business and Functional Documentation
+### Business Documentation
 
-- business questions and analytical goals;
-- client clarifications and scope decisions;
-- business rules for cost, budget, and financial indicators;
-- analytical screens, reports, filters, and expected interactions.
+- business and analytical rules;
+- client clarifications and scope decisions.
 
 ### Technical Documentation
 
 - solution architecture and data flow;
-- ETL process and data integration flow;
-- development and implementation guidelines.
+- ETL process and data integration flow.
 
 ## Recommended Reading Order
 
 For new team members or reviewers, the recommended reading order is:
 
-1. [Business Questions and Client Clarifications](Business-Questions-and-Client-Clarifications)
+1. [Client Questions and Clarifications](Client-Questions-and-Clarifications)
 2. [Business Rules](Business-Rules)
 3. [Solution Architecture](Solution-Architecture)
 4. [ETL Process Documentation](ETL-Process-Documentation)
-5. [Analytical Views and Screens](Analytical-Views-and-Screens)
-6. [Development Guide](Development-Guide)

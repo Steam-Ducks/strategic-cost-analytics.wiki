@@ -1,4 +1,4 @@
-Welcome to the SCARS project wiki.
+# Welcome to the SCARS project wiki.
 
 This wiki centralizes the detailed functional, analytical, and technical documentation of the SCARS project.
 
@@ -7,7 +7,7 @@ This wiki centralizes the detailed functional, analytical, and technical documen
 - [Business Questions and Client Clarifications](Business-Questions-and-Client-Clarifications)
 - [Business Rules](Business-Rules)
 - [Solution Architecture](Solution-Architecture)
-- [Database](Database)
+- [ETL Process Documentation](ETL-Process-Documentation)
 - [Analytical Views and Screens](Analytical-Views-and-Screens)
 - [Development Guide](Development-Guide)
 
@@ -21,7 +21,7 @@ This includes:
 - the clarifications and alignments obtained from the client;
 - the analytical rules used to calculate costs, budget indicators, and financial health;
 - the high-level architecture of the solution;
-- the database structure, including the logical model and dimensional organization;
+- the ETL process used to extract, transform, and load analytical data;
 - the expected dashboards, reports, and screen behaviors;
 - the main technical and development guidelines for the team.
 
@@ -41,8 +41,7 @@ The wiki is organized to support both functional understanding and technical imp
 ### Technical Documentation
 
 - solution architecture and data flow;
-- database structure and modeling;
-- fact and dimension responsibilities;
+- ETL process and data integration flow;
 - development and implementation guidelines.
 
 ## Recommended Reading Order
@@ -52,6 +51,6 @@ For new team members or reviewers, the recommended reading order is:
 1. [Business Questions and Client Clarifications](Business-Questions-and-Client-Clarifications)
 2. [Business Rules](Business-Rules)
 3. [Solution Architecture](Solution-Architecture)
-4. [Database](Database)
+4. [ETL Process Documentation](ETL-Process-Documentation)
 5. [Analytical Views and Screens](Analytical-Views-and-Screens)
 6. [Development Guide](Development-Guide)

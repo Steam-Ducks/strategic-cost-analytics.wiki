@@ -37,7 +37,7 @@ The system must authenticate users through username and password and provide acc
 The system must provide an executive dashboard containing consolidated analytical indicators related to projects, programs, materials, technical hours, and financial metrics.
 
 ### Status
-🚧 In Progress
+✅ Done
 
 ### Acceptance Criteria
 - The dashboard must display:
@@ -65,7 +65,7 @@ The system must provide an executive dashboard containing consolidated analytica
 The system must allow users to filter analytical data by period, program, project, material, collaborator, supplier, and financial classification.
 
 ### Status
-🚧 In Progress
+✅ Done
 
 ### Acceptance Criteria
 - Filters must update all dashboard components dynamically.
@@ -88,7 +88,7 @@ The system must allow users to filter analytical data by period, program, projec
 The system must provide analytical visualizations and tables related to material consumption and material costs across projects and programs.
 
 ### Status
-🚧 In Progress
+✅ Done
 
 ### Acceptance Criteria
 - The system must display:
@@ -119,7 +119,7 @@ The system must provide analytical visualizations and tables related to material
 The system must provide analytical monitoring of technical labor hours and labor costs associated with projects and collaborators.
 
 ### Status
-🚧 In Progress
+✅ Done
 
 ### Acceptance Criteria
 - The system must display:
